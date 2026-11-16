@@ -1,0 +1,67 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.map
+
+# Local build / dump directory — NEVER commit
+out/
+**/out/
+
+# Credential / sensitive material — NEVER commit
+*.bin
+*.hive
+*.dit
+*.dump
+*.dmp
+*.reg
+hashes.txt
+manifest.json
+README_WIPE.txt
+SAM
+SYSTEM
+SECURITY
+SOFTWARE
+ntds.dit
+sam.bin
+out_sam*
+chain_out*
+grab/
+grabtest/
+p4local/
+p2local/
+p3local/
+
+# Logs / lab scripts under out (also covered by out/)
+*.log
+nul.txt
+*.hex
+
+# IDA / reverse engineering
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+
+# Internal notes (not for public GitHub)
+STATUS.md
+docs/PLAN.md
+docs/FEATURES.md
+docs/NAMES.md
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.DS_Store

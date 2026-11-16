@@ -1,0 +1,13 @@
+[package]
+name    = "axhunter-lsa"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Driver-agnostic LSA credential extraction (LDR walk, key extraction, LogonSessionList, WDigest). Shared by AxHunter v1 and v2."
+
+[dependencies]
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Security_Cryptography",
+    "Win32_System_LibraryLoader",
+] }

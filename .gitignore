@@ -1,0 +1,57 @@
+# Python
+**/.venv/
+**/venv/
+**/env/
+**/__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+.pytest_cache/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+**/node_modules/
+**/package-lock.json.bak
+
+# Compiled / build artifacts
+**/build/
+**/dist/
+**/x64/Debug/
+**/x64/Release/
+**/Debug/
+**/Release/
+*.pch
+*.ipdb
+*.iobj
+*.ilk
+*.obj
+*.exp
+*.lib
+*.pdb
+
+# Large compiled binaries (kept locally, pulled fresh when needed)
+*.so
+*.so.*
+*.dll
+*.dylib
+*.a
+*.o
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Loot: extracted during engagements; do not commit
+loot/
+
+# Local scratch
+scratch/
+tmp/

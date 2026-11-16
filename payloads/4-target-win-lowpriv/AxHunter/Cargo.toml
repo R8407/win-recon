@@ -1,0 +1,21 @@
+[workspace]
+resolver = "2"
+members = [
+    "axhunter-lsa",
+    "axhunter_v1",
+    "axhunter_v2",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+windows = { version = "0.58" }
+clap    = { version = "4", features = ["derive"] }
+
+[profile.release]
+opt-level = 3
+lto       = true
+panic     = "abort"

@@ -1,0 +1,20 @@
+[package]
+name = "AxHunter_v2"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+axhunter-lsa = { path = "../axhunter-lsa" }
+clap = { workspace = true }
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Security_Cryptography",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_Security",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_Threading",
+] }
